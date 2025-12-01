@@ -3,7 +3,7 @@
 ## Path
 Ensure your path is set to parent folder in Ubuntu terminal
 ```bash
-cd /home/<user>/Assignment-3-4001
+cd /home/<user>/SYSC4001_A3_P2
 ```
 
 ## Part2 A
@@ -38,4 +38,5 @@ Compile the program
 Run the program
 ```bash
 ./bin/part2B <numTAs>
+
 ```
